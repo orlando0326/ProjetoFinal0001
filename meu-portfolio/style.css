@@ -1,4 +1,4 @@
-/* Portfólio simples, responsivo e mobile-first */
+
 :root {
     --cor-texto: #24292f;
     --cor-secundaria: #59636e;
@@ -59,7 +59,7 @@ a {
     top: 12px;
 }
 
-/* Cabeçalho e navegação */
+
 .topo {
     background: #fff;
     border-bottom: 1px solid var(--cor-borda);
@@ -120,7 +120,6 @@ a {
     display: none;
 }
 
-/* Apresentação */
 .hero {
     display: grid;
     grid-template-columns: 1fr;
@@ -251,7 +250,6 @@ a {
     object-fit: cover;
 }
 
-/* Seções gerais */
 .secao {
     padding-block: 52px;
     scroll-margin-top: 16px;
@@ -301,7 +299,7 @@ a {
     margin-inline: auto;
 }
 
-/* Sobre mim */
+
 .sobre-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -402,7 +400,7 @@ a {
     font-size: 12px;
 }
 
-/* Trajetória */
+
 .trajetoria-card {
     display: grid;
     grid-template-columns: 42px minmax(0, 1fr);
@@ -464,7 +462,7 @@ a {
     display: none;
 }
 
-/* Projetos */
+
 .cabecalho-projetos {
     display: block;
 }
@@ -559,7 +557,7 @@ a {
     font-size: 12px;
 }
 
-/* Conhecimentos */
+
 .conhecimentos-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -671,7 +669,7 @@ a {
     outline-offset: 3px;
 }
 
-/* Telas médias: estilos adicionados sobre a base mobile */
+
 @media (min-width: 640px) {
     .container {
         width: calc(100% - 48px);
@@ -706,7 +704,7 @@ a {
     }
 }
 
-/* Desktop */
+
 @media (min-width: 960px) {
     .navegacao {
         min-height: 68px;
